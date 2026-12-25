@@ -1,0 +1,164 @@
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 孟春紀第一\hspace {1em}十一
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 孟春一曰　　　　\hspace {1em}十一
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 本生二曰　　　　\hspace {1em}十二
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 重己三曰　　　　\hspace {1em}十四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 貴公四曰　　　　\hspace {1em}十五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 去私五曰　　　　\hspace {1em}十六
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 仲春紀第二\hspace {1em}十九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 仲春一曰　　　　\hspace {1em}十九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 貴生二曰　　　　\hspace {1em}二十
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 情慾三曰　　　　\hspace {1em}二十二
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 當染四曰　　　　\hspace {1em}二十三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 功名五曰　　　　\hspace {1em}二十五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 季春紀第三\hspace {1em}二十七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 季春一曰　　　　\hspace {1em}二十七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 盡數二曰　　　　\hspace {1em}二十八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 先己三曰　　　　\hspace {1em}二十九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 圜道五曰　　　　\hspace {1em}三十三
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 孟夏紀第四\hspace {1em}三十五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 孟夏一曰　　　　\hspace {1em}三十五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 勸學二曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 尊師三曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 誣徒四曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 用衆五曰　　　　\hspace {1em}三
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 仲夏紀第五\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 仲夏一曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 大樂二曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 侈樂三曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 適音四曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 古樂五曰　　　　\hspace {1em}三
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 季夏紀第六\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 季夏一曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 音律二曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 音初三曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 制樂四曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 明理五曰　　　　\hspace {1em}三
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 孟秋紀第七\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 孟秋一曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 蕩兵二曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 禁塞四曰　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 懷寵五曰　　　　\hspace {1em}四
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 仲秋紀第八\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 仲秋一曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 論威二曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 決勝四曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 愛士五曰　　　　\hspace {1em}四
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 季秋紀第九\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 季秋一曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 順民二曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 審己四曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 精通五曰　　　　\hspace {1em}四
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 孟冬紀第十\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 孟冬一曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 節喪二曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 安死三曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 異寶四曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 異用五曰　　　　\hspace {1em}四
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 仲冬紀第十一\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 仲冬一曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 至忠二曰　　　　\hspace {1em}四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 忠廉三曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 當務四曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 長見五曰　　　　\hspace {1em}五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 季冬紀第十二\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 季冬一曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 士節二曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 不侵五曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 序意　　　　　　\hspace {1em}五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 有始覽第一\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 有始一曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 應同二曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 聽言四曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 謹聽五曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 務本六曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 諭大七曰　　　　\hspace {1em}五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 孝行覽第二\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 孝行一曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 本味二曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 義賞四曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 慎人六曰　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 遇合七曰　　　　\hspace {1em}六
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 慎大覽第三\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 慎大　　　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 權勳二曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 下賢三曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 報更四曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 順說五曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 不廣六曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 貴因七曰　　　　\hspace {1em}六
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 先識覽第四\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 先識一曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 觀世二曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 知接三曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 悔過四曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 樂成五曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 察微六曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 去宥七曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 正名八曰　　　　\hspace {1em}六
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 審分覽第五\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 審分一曰　　　　\hspace {1em}六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 君守二曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 任數三曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 勿躬四曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 知度五曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 不二七曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 執一八曰　　　　\hspace {1em}七
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 審應覽第六\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 審應一曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 重言二曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 精諭三曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 離謂四曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 淫辭五曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 應言七曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 具備八曰　　　　\hspace {1em}七
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 離俗覽第七\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 離俗一曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 上德三曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 用民四曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 爲欲六曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 貴信七曰　　　　\hspace {1em}七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 舉難八曰　　　　\hspace {1em}八
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 恃君覽第八\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 恃君一曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 知分三曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 召類四曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 達鬱五曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 驕恣七曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 觀表八曰　　　　\hspace {1em}八
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 開春論第一\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 開春一曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 察賢二曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 期賢三曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 貴卒六曰　　　　\hspace {1em}八
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 慎行論第二\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 慎行一曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 無義二曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 壹行四曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 求人五曰　　　　\hspace {1em}八
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 貴直論第三\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 貴直一曰　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 直諫二曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 知化三曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 過理四曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 壅塞五曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 原亂六曰　　　　\hspace {1em}九
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 不苟論第四\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 不苟一曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 贊能二曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 自知三曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 博志五曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 貴當六曰　　　　\hspace {1em}九
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 似順論第五\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 似順一曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 別類二曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 有度三曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 分職四曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 處方五曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 慎小六曰　　　　\hspace {1em}九
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 士容論第六\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 士容一曰　　　　\hspace {1em}九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 務大二曰　　　　\hspace {1em}十
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 上農三曰　　　　\hspace {1em}十
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 任地四曰　　　　\hspace {1em}十
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 辯土五曰　　　　\hspace {1em}十
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 審時六曰　　　　\hspace {1em}十
